@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+data_cache/*.npz
+models/*.pt
+artifacts/*.json
+.pytest_cache/
+.streamlit/
